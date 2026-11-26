@@ -1,5 +1,7 @@
 # Ferramenta OPS — estudo de caso
 
+![Ferramenta OPS — sistema de operações construído com IA](docs/capa/capa.png)
+
 Sistema interno de operações para uma agência de design e desenvolvimento: reúne equipe, contratos, horas e agenda dos projetos em um só lugar, lendo os dados do ClickUp, do Slack e do Google Drive e devolvendo alertas automáticos para a equipe.
 
 > **Sobre este repositório:** o sistema é propriedade da empresa e roda em produção num repositório privado. Aqui está o **estudo de caso** — o problema, a solução, as decisões e o meu papel — sem código, dados de clientes ou de pessoas. As telas mostradas usam dados fictícios.
