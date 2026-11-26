@@ -103,13 +103,27 @@ O resultado foi sair de um protótipo para um sistema em produção, usado pela 
 
 ## Telas
 
-As capturas abaixo usam dados fictícios.
+Capturas do sistema em produção. Nomes de pessoas, clientes e projetos foram trocados por nomes fictícios ou borrados.
 
-<!-- Adicione as imagens em docs/imagens/ e descomente as linhas abaixo -->
-<!-- ![Meus clocks](docs/imagens/meus-clocks.png) -->
-<!-- ![Horas Vendidas x Executadas](docs/imagens/horas-vendidas.png) -->
-<!-- ![Alocação Semanal](docs/imagens/alocacao-semanal.png) -->
-<!-- ![Redistribuir Clocks](docs/imagens/redistribuir-clocks.png) -->
+### Meus clocks
+Cada pessoa monta os clocks do dia e envia tudo ao ClickUp num clique; o calendário mostra as horas de cada dia, feriados e folgas.
+
+![Meus clocks](docs/imagens/meus-clocks.jpg)
+
+### Horas Vendidas x Executadas
+Compara vendido, planejado e executado de cada projeto, com alerta por área quando estoura.
+
+![Horas Vendidas x Executadas](docs/imagens/horas-vendidas.jpg)
+
+### Alocação Semanal
+A agenda oficial da equipe, com a ocupação de cada dia (sub-alocado, cheio, sobrecarregado).
+
+![Alocação Semanal](docs/imagens/alocacao-semanal.jpg)
+
+### Redistribuir Clocks
+Assistente em 5 passos que calcula o peso médio de cada lista e lança a redistribuição no ClickUp.
+
+![Redistribuir Clocks](docs/imagens/redistribuir-clocks.jpg)
 
 ---
 
