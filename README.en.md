@@ -2,7 +2,7 @@
 
 🇧🇷 [Português](README.md) · 🇬🇧 **English**
 
-![OPS Tool — operations system built with AI](docs/capa/capa.png)
+![OPS Tool — operations system built with AI](docs/capa/capa-en.png)
 
 Internal operations system for a design and development agency. It brings the team, contracts, hours and project schedules into one place, reading data from ClickUp, Slack and Google Drive and sending automatic alerts back to the team.
 
